@@ -392,6 +392,11 @@ For the detailed experiment history and exact decisions, consult:
 - `docs/roadmap/` — limitation-fix plan and next-task specifications
 - `docs/audits/` — project progress and audit records
 
+## 16. References 
+
+- BanglaBERT: https://arxiv.org/abs/2101.00204
+- Clip: https://arxiv.org/pdf/2103.00020 
+
 ---
 
 **Project status:** Research prototype · CSE 499B · Bangla multimodal classification
